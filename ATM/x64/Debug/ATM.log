@@ -1,0 +1,4 @@
+﻿  ATM.cpp
+C:\Users\mix&apex\Desktop\projects\c++ Projects\ATM\ATM\ATM.cpp(38,28): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\mix&apex\Desktop\projects\c++ Projects\ATM\ATM\ATM.cpp(378,1): warning C4715: 'PerfromQucikWithdrawManueOption': not all control paths return a value
+  ATM.vcxproj -> C:\Users\mix&apex\Desktop\projects\c++ Projects\ATM\x64\Debug\ATM.exe

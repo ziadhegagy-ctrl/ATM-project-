@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+
+# Build folders
+Debug/
+Release/
+bin/
+obj/
+
+# IntelliSense / cache
+ipch/
+*.ipch
+
+# User settings
+*.user
+*.suo
+
+# Executables
+*.exe
+*.out
